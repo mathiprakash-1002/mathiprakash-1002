@@ -1,21 +1,71 @@
-# 💫 About Me:
-👋 Hi, I'm Mathi Prakash C N, a Computer Science and Engineering undergraduate, AI Enthusiast and Creative Technologist.<br><br>🔭 I’m currently working on real-world software projects as a Winter Intern at NIT Trichy.<br><br>👯 I’m looking to collaborate on AI-powered applications, AI full-stack development, automation and innovative tech projects.<br><br>🤝 I’m looking for opportunities to explore advanced AI technologies and scalable software development.<br><br>🌱 I’m currently learning Generative AI, React, PostgreSQL, API integration and AI automation.<br><br>💬 Ask me about n8n Automation, Prompt Engineering, UI/UX Design, Blender and AI-assisted development.<br><br>🏆 Finalist of India’s No. 1 Biothon at Marwadi University, Gujarat, and participant in Smart India Hackathon and MSME Hackathon.<br><br>🚀 Experienced in developing AI automation agents, stock analysis platforms, robotics and 3D visualization projects.<br><br>⚡ Fun fact: I love transforming creative ideas into real-world technological solutions by combining AI, coding and design.
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="Mathi Prakash C N — AI Development, Automation and Design" />
 
+  [![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=EF4444)](mailto:mathi020407@gmail.com)
+  [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=EF4444)](https://github.com/mathiprakash-1002)
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MATHI PRAKASH C N) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mathi020407@gmail.com) 
+## 01 / About
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mathiprakash-1002&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mathiprakash-1002&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mathiprakash-1002&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Computer Science and Engineering undergraduate interested in building AI-powered applications, full-stack software and intelligent automation. I combine software development with UI/UX design and 3D visualization to create practical, user-focused solutions.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mathiprakash-1002&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Currently expanding my skills in generative AI, PostgreSQL and API integration.
+
+## 02 / Experience
+
+**Winter Intern — NIT Tiruchirappalli**  
+December 2026 · Software Development
+
+Contributing to real-world software projects while developing practical experience in application development and database integration.
+
+**UI/UX Design Intern — Thiranex**  
+Completed internship · UI/UX Design
+
+Gained practical experience in user interface and user experience design, with a focus on user-friendly digital experiences.
+
+## 03 / Selected Projects
+
+| Project | Overview |
+| :--- | :--- |
+| [EquityEye](https://equityeye-development.vercel.app) | Stock analysis platform for fundamental analysis and company comparison. |
+| AI Automation | n8n workflows for email and content automation. |
+| Robotics & 3D Visualization | Exploring practical robotics solutions and creative 3D experiences. |
+
+## 04 / Technical Stack
+
+**Programming**
+
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=EF4444) ![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=flat-square&logo=cplusplus&logoColor=EF4444) ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=EF4444) ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=EF4444)
+
+**Development & Automation**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=EF4444) ![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=EF4444) ![n8n](https://img.shields.io/badge/n8n-18181B?style=flat-square&logo=n8n&logoColor=EF4444)
+
+**Design & Creative Technology**
+
+![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=EF4444) ![Blender](https://img.shields.io/badge/Blender-18181B?style=flat-square&logo=blender&logoColor=EF4444) ![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=EF4444) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-18181B?style=flat-square&logo=unrealengine&logoColor=EF4444) ![Framer](https://img.shields.io/badge/Framer-18181B?style=flat-square&logo=framer&logoColor=EF4444) ![Sketch](https://img.shields.io/badge/Sketch-18181B?style=flat-square&logo=sketch&logoColor=EF4444) ![Canva](https://img.shields.io/badge/Canva-18181B?style=flat-square&logo=canva&logoColor=EF4444)
+
+## 05 / Achievements
+
+- Grand finalist — Biothon, Marwadi University, Gujarat.
+- Participant — Smart India Hackathon and MSME Hackathon.
+- Selected for the NIT Tiruchirappalli Winter Internship.
+
+## 06 / GitHub Activity
+
+<div align="center">
+  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=mathiprakash-1002&amp;show_icons=true&amp;bg_color=09090B&amp;title_color=EF4444&amp;icon_color=DC2626&amp;text_color=D4D4D8&amp;hide_border=true" />
+  <img width="48%" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mathiprakash-1002&amp;layout=compact&amp;bg_color=09090B&amp;title_color=EF4444&amp;text_color=D4D4D8&amp;hide_border=true" />
+  <img width="75%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mathiprakash-1002&amp;background=09090B&amp;ring=DC2626&amp;fire=EF4444&amp;currStreakLabel=EF4444&amp;currStreakNum=F5F5F5&amp;sideNums=F5F5F5&amp;sideLabels=D4D4D8&amp;dates=A1A1AA&amp;hide_border=true" />
+</div>
+
+## 07 / Connect
+
+Open to collaboration on AI-powered applications, automation and innovative software projects.
+
+**Email:** [mathi020407@gmail.com](mailto:mathi020407@gmail.com)
+
+<!-- Add your verified LinkedIn profile URL here. -->
 
 ---
-[![](https://komarev.com/ghpvc/?username=mathiprakash-1002&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center"><sub>ENGINEERING · INTELLIGENCE · CREATIVITY</sub></div>
